@@ -8,3 +8,23 @@ Developed by Riomh Marsh
 * Project Parameters
 * Gameplay Overview
 * UI
+
+## Executive Summary
+The goal for Kingdom Defense (name not final) is to create an enjoyable game to challenge the player in the face of consecutive waves of combat focused gameplay of ever increasing difficulty.
+
+The Kingdom is falling, as it's besieged by evil. The Goblin King marches on the capital's keep at this moment. It is up to you, a noble knight of the realm, to defend the castle, and push back the threat against the good people of the realm. You must fight through hordes of goblins and other vile creatures, while keeping yourself well equipped at the castle armory. Will you be able to save the people of the Kingdom? Or will they be forced under the tyranny of the Goblin King?
+
+This will be a relatively short game catered to a casual gaming audience, that hopes to still offer a decent challenging experience to players of all experience level. It will be wave-based, with the player fighting large groups of enemies at a time, with opportunities to spend currency earned from defeating enemies to improve and restock your equipment. It draws inspiration from infinite enemy games like Bit Blaster XL, with combat aspects loosely inspired by action RPGs like the Elder Scrolls and Dark Souls series.
+
+## Project Parameters
+**Project Duration:** 10.3.2022 - 
+**Alpha Due:** 
+**Engine:** Unity 2021.2.13f1
+**Target Platforms:** PC
+**Primary Programming Language:** C#
+**Team Size:** 1
+**Budget:** $0
+**Software Supported:** Unity, Visual Studio 2019, Unity Asset Store
+**Target Audience:** 13-30, predominantly male, as this is the audience most likely to enjoy this sort of action RPG style setting and gameplay.
+
+## Gameplay Overview
