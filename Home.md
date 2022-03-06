@@ -18,13 +18,21 @@ This will be a relatively short game catered to a casual gaming audience, that h
 
 ## Project Parameters
 **Project Duration:** 10.3.2022 - 
+
 **Alpha Due:** 
+
 **Engine:** Unity 2021.2.13f1
+
 **Target Platforms:** PC
+
 **Primary Programming Language:** C#
+
 **Team Size:** 1
+
 **Budget:** $0
+
 **Software Supported:** Unity, Visual Studio 2019, Unity Asset Store
+
 **Target Audience:** 13-30, predominantly male, as this is the audience most likely to enjoy this sort of action RPG style setting and gameplay.
 
 ## Gameplay Overview
