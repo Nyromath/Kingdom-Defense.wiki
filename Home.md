@@ -17,9 +17,9 @@ The Kingdom is falling, as it's besieged by evil. The Goblin King marches on the
 This will be a relatively short game catered to a casual gaming audience, that hopes to still offer a decent challenging experience to players of all experience level. It will be wave-based, with the player fighting large groups of enemies at a time, with opportunities to spend currency earned from defeating enemies to improve and restock your equipment. It draws inspiration from infinite enemy games like Bit Blaster XL, with combat aspects loosely inspired by action RPGs like the Elder Scrolls and Dark Souls series.
 
 ## Project Parameters
-**Project Duration:** 10.3.2022 - 
+**Project Duration:** 24.2.2022 - 15.4.2022
 
-**Alpha Due:** 
+**Alpha Due:** 9.3.2022
 
 **Engine:** Unity 2021.2.13f1
 
