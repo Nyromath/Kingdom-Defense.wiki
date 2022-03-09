@@ -42,4 +42,6 @@ This will be a relatively short game catered to a casual gaming audience, that h
      * **Block:** The player raises their shield and reduces the damage taken from enemy attacks.
      * **Dodge:** The player moves quickly in the direction they're moving to avoid enemy attacks.
 
-* **NPC Interaction:**
+* **NPC Interaction:** Between waves of enemies, the player will be able to return to the castle. Here, the player may speak with various NPCs within, who may have different things to say depending on your success.
+
+* **Shop:** While in the castle, the player may also go to the castle armory, where they may use currency earned from defeating enemies in order to purchase items from the armorer. Items may include weapons, armour, and consumable items having various effects such as ranged damage, healing or other improvements to the player's skills.
