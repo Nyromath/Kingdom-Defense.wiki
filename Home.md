@@ -41,7 +41,27 @@ This will be a relatively short game catered to a casual gaming audience, that h
      * **Attack:** The player swings their weapon and deals damage to an opposing enemy.
      * **Block:** The player raises their shield and reduces the damage taken from enemy attacks.
      * **Dodge:** The player moves quickly in the direction they're moving to avoid enemy attacks.
+     * **Use an Item:** The player uses an item from their quickslot. Stamina cost depends on the item.
 
 * **NPC Interaction:** Between waves of enemies, the player will be able to return to the castle. Here, the player may speak with various NPCs within, who may have different things to say depending on your success.
 
 * **Shop:** While in the castle, the player may also go to the castle armory, where they may use currency earned from defeating enemies in order to purchase items from the armorer. Items may include weapons, armour, and consumable items having various effects such as ranged damage, healing or other improvements to the player's skills.
+
+* **Consumable Items:** The player can use consumable items from their quickslot. These are currently items that I plan to implement:
+     * **Healing Potion:** The player restores some health.
+     * **Strength Potion:** The player's attack damage is increased temporarily.
+     * **Haste Potion:** The player's movement speed is increased temporarily.
+     * **Resistance Potion:** The player takes less damage from enemy attacks temporarily.
+     * **Throwing Knife:** The player throws a knife which deals damage to the first enemy it hits.
+
+## UI
+
+**Main Menu**
+
+**HUD**
+
+**Pause Menu**
+
+**Dialogue Screen**
+
+**Shop Menu**
