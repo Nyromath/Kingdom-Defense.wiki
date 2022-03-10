@@ -59,11 +59,16 @@ This will be a relatively short game catered to a casual gaming audience, that h
 ## UI
 
 **Main Menu**
+![image](https://user-images.githubusercontent.com/79881482/157655091-a53cd857-ccad-4171-8415-dfa3a2f61c40.png)
 
 **HUD**
+![image](https://user-images.githubusercontent.com/79881482/157655147-2addbd99-3588-4d92-885a-e35b1e555464.png)
 
 **Pause Menu**
+![image](https://user-images.githubusercontent.com/79881482/157655243-59f87eee-53f3-4a39-bad5-6de771f38cc2.png)
 
 **Dialogue Screen**
+![image](https://user-images.githubusercontent.com/79881482/157655285-f0caf8f2-afb3-4466-81ac-6f9118b8de86.png)
 
 **Shop Menu**
+![image](https://user-images.githubusercontent.com/79881482/157655318-6056f8d4-11e1-400a-ba5d-8f8dface28d9.png)
