@@ -54,6 +54,8 @@ This will be a relatively short game catered to a casual gaming audience, that h
      * **Resistance Potion:** The player takes less damage from enemy attacks temporarily.
      * **Throwing Knife:** The player throws a knife which deals damage to the first enemy it hits.
 
+* **Saving and Loading:** The player will not be presented the option to save their game. Instead, the game will automatically save after the player completes a wave of enemies. The player will be able to load a save file from the main menu.
+
 ## UI
 
 **Main Menu**
