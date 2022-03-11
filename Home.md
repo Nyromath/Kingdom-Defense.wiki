@@ -47,6 +47,8 @@ This will be a relatively short game catered to a casual gaming audience, that h
 
 * **Enemies:** Waves of enemies will spawn to attack the player and the castle. If the player's HP or the castle's HP reaches 0, the player loses the game.
 
+* **Saving and Loading:** The player will not be presented the option to save their game. Instead, the game will automatically save after the player completes a wave of enemies. The player will be able to load a save file from the main menu.
+
 **SUPPLEMENTARY FEATURES:** These are features that are not required for the project to be considered finished, but will add to the gameplay experience if they are implemented, and provides a way forward for the development process beyond the Minimum Viable Product.
 
 * **NPC Interaction:** Between waves of enemies, the player will be able to return to the castle. Here, the player may speak with various NPCs within, who may have different things to say depending on your success.
@@ -59,8 +61,6 @@ This will be a relatively short game catered to a casual gaming audience, that h
      * **Haste Potion:** The player's movement speed is increased temporarily.
      * **Resistance Potion:** The player takes less damage from enemy attacks temporarily.
      * **Throwing Knife:** The player throws a knife which deals damage to the first enemy it hits.
-
-* **Saving and Loading:** The player will not be presented the option to save their game. Instead, the game will automatically save after the player completes a wave of enemies. The player will be able to load a save file from the main menu.
 
 ## UI
 
