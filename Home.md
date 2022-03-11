@@ -37,11 +37,17 @@ This will be a relatively short game catered to a casual gaming audience, that h
 
 ## Gameplay Overview
 
+* **CORE FEATURES:** These are features that must be complete for the project to be considered finished.
+
 * **Combat:** The player will be able to perform the following actions in combat, but each one will drain Stamina. Stamina will regenerate over time, but these actions can not be performed if the player has none left. Managing Stamina will be a crucial part of success in combat.
      * **Attack:** The player swings their weapon and deals damage to an opposing enemy.
      * **Block:** The player raises their shield and reduces the damage taken from enemy attacks.
      * **Dodge:** The player moves quickly in the direction they're moving to avoid enemy attacks.
      * **Use an Item:** The player uses an item from their quickslot. Stamina cost depends on the item.
+
+* **Enemies:** Waves of enemies will spawn to attack the player and the castle. If the player's HP or the castle's HP reaches 0, the player loses the game.
+
+* **SUPPLEMENTARY FEATURES:** These are features that are not required for the project to be considered finished, but will add to the gameplay experience if they are implemented, and provides a way forward for the development process beyond the Minimum Viable Product.
 
 * **NPC Interaction:** Between waves of enemies, the player will be able to return to the castle. Here, the player may speak with various NPCs within, who may have different things to say depending on your success.
 
